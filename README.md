@@ -22,5 +22,5 @@ An end-to-end data analysis project exploring 4,000+ movies from Kaggle to uncov
 ```bash
 pip install -r requirements.txt
 python main.py
-- **Model achieves R² = 0.68**, MAE = 0.41
+
 
